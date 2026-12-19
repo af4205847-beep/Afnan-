@@ -1,0 +1,97 @@
+:root {
+  /* Primary Colors */
+  --color-primary: #1e3a8a; /* أزرق داكن - ثقة وتركيز */
+  --color-secondary: #41ab5d; /* أزرق متوسط - عناصر تفاعلية */
+  --color-accent: #f59e0b; /* ذهبي/برتقالي - لفت الانتباه */
+
+  /* Backgrounds */
+  --color-bg-main: #ffffff; /* خلفية أساسية */
+  --color-bg-section: #f3f4f6; /* خلفية أقسام */
+  --color-bg-card: #ffffff; /* كروت */
+
+  /* Text */
+  --color-text-main: #111827; /* نص أساسي (غامق وواضح) */
+  --color-text-secondary: #6b7280; /* نص ثانوي */
+  --color-text-light: #ffffff; /* نص على خلفية غامقة */
+
+  /* Borders & UI */
+  --color-border: #e5e7eb;
+  --color-hover: #1d4ed8;
+
+  /* Status */
+  --color-success: #10b981;
+  --color-error: #ef4444;
+  --section-padding: 50px;
+}
+* {
+  -webkit-box-sizing: border-box;
+  -moz-box-sizing: border-box;
+  box-sizing: border-box;
+}
+body {
+  font-family: "Roboto", sans-serif;
+}
+.wrapper {
+  height: calc(100vh - 62.78px);
+  background-color: var(--color-bg-section);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.header-animate {
+  padding: 20px;
+  background-color: var(--color-hover);
+  color: var(--color-bg-card);
+  font-weight: bold;
+}
+.box {
+  background-color: var(--color-bg-main);
+  width: 350px;
+  max-width: 400px;
+  height: fit-content;
+  border-radius: 20px;
+  box-shadow: 0px 0px 15px 5px #d5d5d5;
+  padding: 20px;
+}
+.box .buttons {
+  margin-bottom: 30px;
+}
+.box .buttons a {
+  display: block;
+  width: 100%;
+  margin: 0px 0px 20px;
+  text-decoration: none;
+  text-align: center;
+  background-color: var(--color-secondary);
+  padding: 15px 25px;
+  border-radius: 10px;
+  color: white;
+  font-weight: bold;
+}
+.box .file {
+  display: flex;
+  align-items: center;
+  text-decoration: none;
+  width: 100%;
+  background-color: var(--color-border);
+  padding: 10px 5px;
+  border-radius: 7px;
+  transition: 0.3s;
+}
+.box .file:hover {
+  background-color: var(--color-accent);
+}
+.box .file:hover span {
+  color: white;
+}
+.box .file span {
+  text-align: right;
+  margin-right: 10px;
+  font-size: 14px;
+  font-weight: bold;
+  color: var(--color-text-main);
+  flex: 1;
+}
+.box img {
+  width: 35px;
+}

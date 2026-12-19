@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="ar">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Noto+Sans+Arabic:wght@100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="CSS/all.min.css" />
+    <link rel="stylesheet" href="CSS/normalize.css" />
+    <link rel="stylesheet" href="CSS/stylee.css" />
+    <link rel="stylesheet" href="CSS/style.css" />
+    <title>تسجيل الدخول | سجل الأن لتعلم العروض الشعرية</title>
+  </head>
+  <body>
+    <div class="header-animate">
+      <marquee direction="right" scroll-delay="0"
+        >تصميم برنامج قائم علي الأدب الرقمي التفاعلي لتنمية المهارات العروضية و
+        أثره علي الحس اللغوي لدي طالبات الصف الثانوي الأزهري
+      </marquee>
+    </div>
+    <div class="wrapper">
+      <div class="inner">
+        <img src="images/muslim-girl.png" class="girl" alt="" />
+        <h2>تسجيل الدخول</h2>
+        <form action="main.html" id="loginForm" method="get">
+          <div class="input">
+            <i class="fa-solid fa-person"></i>
+            <input
+              type="text"
+              placeholder="اسم المستخدم"
+              id="username"
+              required
+            />
+          </div>
+          <div class="input">
+            <i class="fa-solid fa-lock"></i>
+            <input
+              type="password"
+              placeholder="كلمة السر"
+              id="password"
+              required
+            />
+          </div>
+          <input type="submit" value="دخـــــول" />
+        </form>
+      </div>
+    </div>
+    <script>
+      document
+        .getElementById("loginForm")
+        .addEventListener("submit", function (e) {
+          e.preventDefault();
+
+          const usernameInput = document.getElementById("username");
+          const username = usernameInput.value; // 👈 مهم جدًا
+
+          console.log("VALUE:", username); // للتأكد
+
+          localStorage.setItem("user", username);
+
+          window.location.href = "main.html";
+        });
+    </script>
+  </body>
+</html>

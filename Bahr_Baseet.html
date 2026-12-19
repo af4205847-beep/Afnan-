@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="ar">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- Roboto Arabic Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Noto+Sans+Arabic:wght@100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="CSS/all.min.css" />
+    <link rel="stylesheet" href="css/normalize.css" />
+    <link rel="stylesheet" href="CSS/style.css" />
+    <title>الدرس الأول | البحر البسيط</title>
+  </head>
+  <body>
+    <!-- Start Header -->
+    <div class="header">
+      <div class="container">
+        <div class="logo">
+          <i class="fa-solid fa-book"></i>
+          <span>البحر البسيط</span>
+        </div>
+        <div class="nav">
+          <i class="fa-solid fa-bars toggle"></i>
+          <ul class="links">
+            <li><a href="main.html">الرئيسية</a></li>
+            <li><a href="main.html#lessons">الدروس</a></li>
+            <li><a href="main.html#tests">الإختبارات</a></li>
+            <li><a href="main.html#supervisors">لجنة الإشراف</a></li>
+            <li><a href="main.html#researcher">عن الباحثة</a></li>
+            <li class="dropdown">
+              <a href="#">المصادر</a><i class="fa-solid fa-angle-down"></i>
+              <div class="menu">
+                <a href="https://www.ekb.eg/ar/home" target="_blank">بنك المعرفة</a>
+                <a href="https://search.mandumah.com/MyResearch/Home" target="_blank">دار المنظومة</a>
+                <a href="https://chatgpt.com/" target="_blank">Chat Gpt</a>
+              </div>
+            </li>
+          </ul>
+        </div>
+        <a href="index.html" class="log">تسجيل الدخول</a>
+      </div>
+    </div>
+    <!-- End Header -->
+    <!-- Start Wrapper -->
+    <div class="wrapper">
+      <div class="container">
+        <div class="title"><i class="fa-solid fa-person-chalkboard"></i>محتوي الدرس</div>
+        <iframe
+          src="https://drive.google.com/file/d/1nsjU-5awKBLEck5PoMGQgKO8DpX5s5ID/preview"
+          frameborder="0"
+        ></iframe>
+        <div class="download-widget">
+          <span>لتحميل درس البحر البسيط اضغط علي الزر التالي:</span>
+          <a href="Docs/baseet.pdf" class="down" download
+            >تحميل <i class="fa-solid fa-download"></i
+          ></a>
+        </div>
+        <h2 class="title"><i class="fa soli fa-play"></i>فيديوهات الشرح</h2>
+        <div class="video-widget">
+          <div class="row">
+            <div class="info">
+              <img src="images/mp4.svg" alt="">
+              <div class="about">
+                <span class="author"><i class="fa-solid fa-pencil"></i>د/ أحمد غريب</span>
+                <span class="time"><i class="fa-regular fa-clock"></i>المدة / 3د و 18ث</span>
+              </div>
+            </div>
+            <button onclick="openVideo('Videos/baseet/baseet_video.mp4')"><i class="fa-solid fa-play"></i>عرض</button>
+          </div>
+          <div class="row">
+            <div class="info">
+              <img src="images/mp4.svg" alt="">
+              <div class="about">
+                <span class="author"><i class="fa-solid fa-pencil"></i>أ/ عمار الكسجي</span>
+                <span class="time"><i class="fa-regular fa-clock"></i>المدة / 1د و 4ث</span>
+              </div>
+            </div>
+            <button onclick="openVideo('Videos/baseet/Reel_one.mp4')"><i class="fa-solid fa-play"></i>عرض</button>
+          </div>
+          <div class="row">
+            <div class="info">
+              <img src="images/mp4.svg" alt="">
+              <div class="about">
+                <span class="author"><i class="fa-solid fa-pencil"></i>أ / لخضر بيصة</span>
+                <span class="time"><i class="fa-regular fa-clock"></i>المدة / 2د و 36ث</span>
+              </div>
+            </div>
+            <button onclick="openVideo('Videos/baseet/Reel_two.mp4')"><i class="fa-solid fa-play"></i>عرض</button>
+          </div>
+        </div>
+        <h2 class="title">الإختبارات</h2>
+        <div class="lesson-tests">
+          <img src="images/exam.jpg" alt="">
+          <div class="box">
+            <div class="btn">للإنتقال إلي الإختبار مباشرة <a href="exams/test_one.html" target="_blank">إنتقل</a></div>
+            <div class="btn">للإنتقال إلي صفحة الإختبارات <a href="main.html#tests">إنتقل</a></div>
+          </div>
+        </div>
+    
+        <!-- popup -->
+    
+        <div class="popup" id="popup">
+          <div class="popup-content">
+            <button class="close" onclick="closePopup()">×</button>
+    
+            <video id="videoPlayer" controls>
+              <source id="videoSource" src="" />
+            </video>
+          </div>
+        </div>
+    </div>
+    <div class="footer">
+      &copy;تم التصميم بواسطة M & A لأنظمة تكنولوجيا التعليم<br />
+      01091736169 & 01012471252
+    </div>
+    <!-- End Wrapper -->
+    <script>
+      const popup = document.getElementById("popup");
+
+      const video = document.getElementById("videoPlayer");
+
+      const source = document.getElementById("videoSource");
+
+      function openVideo(videoFile) {
+        source.src = videoFile;
+
+        video.load();
+
+        popup.style.display = "flex";
+
+        video.play();
+      }
+
+      function closePopup() {
+        video.pause();
+
+        video.currentTime = 0;
+
+        popup.style.display = "none";
+      }
+    </script>
+  </body>
+</html>
